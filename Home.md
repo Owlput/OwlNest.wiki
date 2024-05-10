@@ -10,4 +10,7 @@ OwlNest is a open-source project with transparency and can be hosted on your loc
 OwlNest is more like an additional layer of network(software defined network) on top of traditional network. Ideally, there is a real person behind every node of OwlNest, like people's homes, but digital. Hence, we will re-establish our digital existence without centeralized services, and establish connection with not only the nodes, but also the people behind them.
 
 ## Reconnect
-Since we have a real person behind every node, what we ultimately encourage is the connection between people. Centralized services can easily cut our connection to the rest of the world and form hard-to-traverse desert and even isolated islands. We need connection to other people for our well-being. With OwlNest,we shall reconnect.  
+Since we have a real person behind every node, what we ultimately encourage is the connection between people. Centralized services can easily cut our connection to the rest of the world and form hard-to-traverse desert and even isolated islands. We need connection to other people for our well-being. With OwlNest, we shall reconnect.  
+
+# Legal
+OwlNest is E2E by default, but complete security and privacy are not possible. Your IP addresses will be known by all peers participated in the network. Any illegal behaviour shall not be tolerated.
